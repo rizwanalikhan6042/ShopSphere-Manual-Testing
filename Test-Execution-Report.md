@@ -11,11 +11,10 @@
 
 | Metric | Count |
 |---|---:|
-| Total Test Cases | 24 |
-| Passed | 18 |
-| Failed | 1 |
-| Blocked | 1 |
-| Not Run | 4 |
+| Total Test Cases | 27 |
+| Passed | 19 |
+| Failed | 3 |
+| Blocked | 5 |
 
 ## Testing Scope
 - Login & Registration
